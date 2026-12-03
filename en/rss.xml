@@ -5,7 +5,7 @@
     <link>https://war.cngov.org/en/</link>
     <description>Everyone promises victory before the battle. No one can do the math afterwards.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:22:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:27:22 GMT</lastBuildDate>
     <atom:link href="https://war.cngov.org/en/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Why Was the Siege of Osaka Fought?</title>
@@ -386,6 +386,20 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>The Space Race: From Sputnik to Apollo</title>
+      <link>https://war.cngov.org/en/space-race/</link>
+      <guid isPermaLink="true">https://war.cngov.org/en/space-race/</guid>
+      <description>Rockets, satellites and moonshots were built on state money, engineering systems and a competition for global legitimacy.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Cuban Revolution: How a Small Island Challenged the United States</title>
+      <link>https://war.cngov.org/en/cuban-revolution/</link>
+      <guid isPermaLink="true">https://war.cngov.org/en/cuban-revolution/</guid>
+      <description>A nationalist revolution against Batista became a socialist state, a Soviet ally and a permanent challenge to American power in the Caribbean.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>The Nazis Did Not Take Power in One Election</title>
       <link>https://war.cngov.org/en/nazi-seizure-of-power/</link>
       <guid isPermaLink="true">https://war.cngov.org/en/nazi-seizure-of-power/</guid>
@@ -411,20 +425,6 @@
       <link>https://war.cngov.org/en/berlin-airlift/</link>
       <guid isPermaLink="true">https://war.cngov.org/en/berlin-airlift/</guid>
       <description>The Berlin Airlift was the Cold War’s first logistics contest, proving a city could survive by air and blockade could replace war.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How Did Bougainville Civil War Begin?</title>
-      <link>https://war.cngov.org/en/bougainville-civil-war/</link>
-      <guid isPermaLink="true">https://war.cngov.org/en/bougainville-civil-war/</guid>
-      <description>The Bougainville conflict the Solomon Civil War or the Civil War of the North Solomons was a multi-layered armed conflict fought from 1988 to 1998 in.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Why Was the Battle of Gate Pa Fought?</title>
-      <link>https://war.cngov.org/en/battle-of-gate-pa/</link>
-      <guid isPermaLink="true">https://war.cngov.org/en/battle-of-gate-pa/</guid>
-      <description>The Tauranga campaign was a six-month-long armed conflict in New Zealand&apos;s Bay of Plenty in early 1864.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

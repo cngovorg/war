@@ -5,7 +5,7 @@
     <link>https://war.cngov.org/</link>
     <description>打之前人人都说能赢，打完之后没人算得清那笔账。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:22:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:27:24 GMT</lastBuildDate>
     <atom:link href="https://war.cngov.org/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>大坂之役是怎么打起来的？</title>
@@ -74,7 +74,7 @@
       <title>卡吉尔战争是怎么打起来的？</title>
       <link>https://war.cngov.org/kargil-war/</link>
       <guid isPermaLink="true">https://war.cngov.org/kargil-war/</guid>
-      <description>在印度，这场冲突也被称为“维杰行动”，这是印度在该地区军事行动的代号。</description>
+      <description>1999年，巴基斯坦军队和武装分子越过控制线，占领卡吉尔高地。印度用炮火和步兵反攻，双方在严寒和高海拔作战；美国介入后，巴基斯坦撤军。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -242,7 +242,7 @@
       <title>哈丁战役是怎么打起来的？</title>
       <link>https://war.cngov.org/battle-of-hattin/</link>
       <guid isPermaLink="true">https://war.cngov.org/battle-of-hattin/</guid>
-      <description>由于附近同名死火山的形状，它也被称为哈丁之角之战。</description>
+      <description>1187年7月，萨拉丁在哈丁角包围十字军主力，切断水源。十字军骑士在酷热中崩溃，耶路撒冷王国的主力被俘，随后圣城重新落入穆斯林手中。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -281,14 +281,14 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>马穆鲁克为什么能挡住蒙古人？</title>
+      <title>马穆鲁克：挡住蒙古人的条件</title>
       <link>https://war.cngov.org/ain-jalut/</link>
       <guid isPermaLink="true">https://war.cngov.org/ain-jalut/</guid>
       <description>1260年，马穆鲁克苏丹库图兹和将领拜巴尔斯在艾因贾鲁迎战蒙古军。蒙古主力因大汗去世东返，留下的偏师被击溃。此战阻止了蒙古向西扩张。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>萨拉丁为什么能赎回耶路撒冷？</title>
+      <title>萨拉丁：赎回耶路撒冷的条件</title>
       <link>https://war.cngov.org/saladin-jerusalem/</link>
       <guid isPermaLink="true">https://war.cngov.org/saladin-jerusalem/</guid>
       <description>萨拉丁在哈丁战役后收复耶路撒冷，允许居民赎买自由，保护圣墓教堂。此举既赢得穆斯林支持，也为谈判留下空间。</description>
@@ -323,7 +323,7 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>萨尔贡为什么能建立第一个帝国？</title>
+      <title>萨尔贡：建立第一个帝国的动机</title>
       <link>https://war.cngov.org/sargon-akkad/</link>
       <guid isPermaLink="true">https://war.cngov.org/sargon-akkad/</guid>
       <description>萨尔贡把阿卡德从城邦变成跨城邦的军事政权。他靠常备军、任命地方总督和掠夺式贡赋维持统治。阿卡德帝国没有长久制度，却留下“天下之王”的政治模板。</description>
@@ -372,7 +372,7 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>高加米拉：亚历山大为什么能击溃大流士？</title>
+      <title>高加米拉：亚历山大：击溃大流士的条件</title>
       <link>https://war.cngov.org/gaugamela/</link>
       <guid isPermaLink="true">https://war.cngov.org/gaugamela/</guid>
       <description>公元前331年，亚历山大在高加米拉击败大流士三世。波斯军人数占优，还有战车和骑兵，但马其顿方阵与 Companion cavalry 配合，撕开缺口。大流士逃跑，波斯帝国崩溃。</description>
@@ -383,6 +383,20 @@
       <link>https://war.cngov.org/thermopylae/</link>
       <guid isPermaLink="true">https://war.cngov.org/thermopylae/</guid>
       <description>公元前480年，斯巴达国王列奥尼达率希腊联军守温泉关，阻挡波斯陆军。正面守了数日，但波斯人从山路绕后，联军崩溃。温泉关不是决定性胜利，却成为抵抗的象征。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>太空竞赛：从斯普特尼克到阿波罗</title>
+      <link>https://war.cngov.org/space-race/</link>
+      <guid isPermaLink="true">https://war.cngov.org/space-race/</guid>
+      <description>太空竞赛是冷战的延伸，也是科学、军事和宣传的混合体。它把火箭、卫星和宇航员变成国家能力的象征，也留下了通信、气象和载人航天的长期遗产。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>古巴革命：一个小岛怎样挑战美国</title>
+      <link>https://war.cngov.org/cuban-revolution/</link>
+      <guid isPermaLink="true">https://war.cngov.org/cuban-revolution/</guid>
+      <description>古巴革命从民族主义起义变成社会主义国家，靠的是游击战、土地改革、苏联援助和美国的敌意。它实现了教育和医疗的扩张，也付出了政治压制和经济依赖的代价。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -411,20 +425,6 @@
       <link>https://war.cngov.org/berlin-airlift/</link>
       <guid isPermaLink="true">https://war.cngov.org/berlin-airlift/</guid>
       <description>柏林空运是冷战第一次大规模后勤对抗。它证明一座城市可以靠空运生存，也证明封锁与反封锁可以成为战争之外的另一种较量。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>布干维尔内战为什么非打不可？</title>
-      <link>https://war.cngov.org/bougainville-civil-war/</link>
-      <guid isPermaLink="true">https://war.cngov.org/bougainville-civil-war/</guid>
-      <description>所罗门内战或北所罗门内战是1988年至1998年在巴布亚新几内亚北所罗门省发生的多层次武装冲突，冲突双方为澳大利亚和印度尼西亚支持的巴布亚新几内亚政府与布干维尔革命军、所罗门群岛其他地区和据称斐济的分离主义势力。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>霸门之战为什么停不下来？</title>
-      <link>https://war.cngov.org/battle-of-gate-pa/</link>
-      <guid isPermaLink="true">https://war.cngov.org/battle-of-gate-pa/</guid>
-      <description>陶朗加战役是 1864 年初在新西兰丰盛湾发生的一场长达六个月的武装冲突，也是围绕土地所有权和主权问题展开的新西兰战争的一部分。这次运动是入侵怀卡托的后续行动，其目的是镇压毛利国王运动，殖民政府认为毛利国王运动是对英国君主制的挑战。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

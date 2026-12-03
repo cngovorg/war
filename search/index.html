@@ -100,7 +100,7 @@ const copy = {"kicker":"频道搜索","title":"找一桩故事","lede":"先搜�
         var title = String(item.title || '').toLowerCase();
         var hook = String(item.hook || '').toLowerCase();
         var desc = String(item.description || '').toLowerCase();
-        var motifs = (item.motifs || []).join(' ').toLowerCase();
+        var motifs = (item.motifLabels || item.motifs || []).join(' ').toLowerCase();
         var civ = String(item.civilizationLabel || '').toLowerCase();
         var era = (String(item.eraLabel || '') + ' ' + String(item.era || '')).toLowerCase();
         var theme = String(item.themeLabel || '').toLowerCase();
@@ -149,7 +149,7 @@ const copy = {"kicker":"频道搜索","title":"找一桩故事","lede":"先搜�
         var terms = termsOf(activeQuery);
         var slice = current.slice(0, shown);
         resultsEl.innerHTML = slice.map(function (item) {
-          var motifText = (item.motifs || []).slice(0, 3).join(' · ');
+          var motifText = (item.motifLabels || item.motifs || []).slice(0, 3).join(' · ');
           return '<a class="search-result" href="' + esc(item.url) + '">' +
             '<span class="search-result-top">' + esc(item.themeLabel) + ' · ' + esc(item.civilizationLabel) + (item.eraLabel ? ' · ' + esc(item.eraLabel) : '') + '</span>' +
             '<h2>' + highlight(item.title, terms) + '</h2>' +
@@ -194,7 +194,7 @@ const copy = {"kicker":"频道搜索","title":"找一桩故事","lede":"先搜�
         if (booted) return;
         booted = true;
         statusEl.textContent = copy.loading;
-        fetch(indexUrl, { cache: 'force-cache' })
+        fetch(indexUrl + '?v=' + Date.now(), { cache: 'no-store' })
           .then(function (response) {
             if (!response.ok) throw new Error('index ' + response.status);
             return response.json();

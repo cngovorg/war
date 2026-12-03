@@ -1,4 +1,4 @@
-const VERSION = 'cngov-v1';
+const VERSION = 'cngov-v2';
 const PRECACHE = ['/', '/offline/'];
 
 self.addEventListener('install', (event) => {
@@ -33,6 +33,23 @@ self.addEventListener('fetch', (event) => {
           return response;
         })
         .catch(async () => (await caches.match(request)) || caches.match('/offline/')),
+    );
+    return;
+  }
+
+  // Search indexes are content, not immutable assets: always prefer the network,
+  // and only fall back to the last good copy when offline.
+  if (url.pathname.endsWith('/search-index.json')) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(VERSION).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request)),
     );
     return;
   }

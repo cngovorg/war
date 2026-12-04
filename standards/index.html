@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="尘与土 · 开战 RSS" href="/rss.xml"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>编辑标准 · 尘与土</title> <meta name="description" content="尘与土如何选来源、做事实核查、处理双语与 AI、更正错误。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://war.cngov.org/standards/"> <link rel="alternate" hreflang="zh-CN" href="https://war.cngov.org/standards/"><link rel="alternate" hreflang="en-US" href="https://war.cngov.org/en/standards/"><link rel="alternate" hreflang="x-default" href="https://war.cngov.org/standards/"> <meta property="og:type" content="website"> <meta property="og:site_name" content="尘与土 · 开战"> <meta property="og:title" content="编辑标准 · 尘与土"> <meta property="og:description" content="尘与土如何选来源、做事实核查、处理双语与 AI、更正错误。"> <meta property="og:url" content="https://war.cngov.org/standards/"> <meta property="og:locale" content="zh_CN"> <meta property="og:image" content="https://war.cngov.org/og-default.webp"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="编辑标准 · 尘与土"> <meta name="twitter:description" content="尘与土如何选来源、做事实核查、处理双语与 AI、更正错误。"> <meta name="twitter:image" content="https://war.cngov.org/og-default.webp">   <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"尘与土 · 开战","url":"https://war.cngov.org","inLanguage":"zh-CN"}]</script><link rel="stylesheet" href="/_astro/BaseLayout.CrsX_tFU.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="尘与土，回主站"> <span class="brand-mark">尘与土</span> <span class="brand-sub">Dust &amp; Soil</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/" aria-current="page">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/standards/" hreflang="en" aria-label="EN · Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <section class="page-head"> <div class="container"> <p class="hero-kicker">编辑标准</p> <h1>我们怎么判断一篇稿子能不能发</h1> <p>不是“看起来像历史”，而是每个关键判断都能被追到来源。</p> </div> </section> <div class="narrow" style="padding: 44px 0 80px;"> <div class="prose" style="font-size:17px;"> <p> 尘与土是一个独立的历史故事项目。我们不把“通史概述”当成研究，也不把“维基百科”当成来源。每一篇稿子都要经过选题、研究、事实核查、语言编辑、双语对等和发布检查。 </p> <h2>一、先问真问题</h2> <p> 一个题目进入生产，不是因为它“还没有条目”，而是因为它能改变读者对一个重要问题的理解。每篇必须回答：发生了什么、为什么会这样、谁受益谁受损、还有什么解释、今天为什么值得读。 </p> <h2>二、来源分级</h2> <ul> <li>一手材料：铭文、档案、编年史、法令、书信、回忆录、考古报告、博物馆藏品记录。能找到就用；引语必须回到原文或可靠译本。</li> <li>学术研究：同行评议专著、期刊论文、大学出版社。用来支撑解释性判断。</li> <li>机构材料：博物馆、国家档案馆、UNESCO、官方修史项目。用来核对事实与图像。</li> <li>优质二手：严肃历史媒体、质量报刊长文。只作补充，不单独支撑争议判断。</li> <li>参考工具：Britannica、专业百科、维基百科。只用来发现线索和核对译名，不作为最终来源。</li> </ul> <h2>三、事实核查</h2> <p> 我们把稿子拆成一条条 claim：日期、数字、引语、因果判断、人物关系。每条 claim 记录来源、页码或链接、来源等级、核查人和状态。有争议的判断要有多个独立来源，并写出最强反方。引语必须能回到原文或可靠译本。 </p> <h2>四、双语不是翻译</h2> <p> 英文版是同一事实基础上的英文重写。事实、数字、引语和判断必须与中文一致；文化语境可以改写，但不能改变论证。每篇由双语编辑签对等检查，不是只跑脚本。 </p> <h2>五、AI 的使用</h2> <p> AI 可以帮我们找线索、起草、做语言检查和机械核对。AI 不能单独署名来源，不能生成不存在的引语、页码或档案，不能生成真实人物的假照片。2026-12-04 起，本轮采用 AI 独立三视角审稿；人类专家签名改为可选加签。AI 审稿的局限与口径会公开，不冒充人类专家背书。AI 参与的文章会在页面标明。 </p> <h2>六、图片</h2> <p> 真实图片优先：博物馆 CC0、公共领域、授权图片，每张有来源、作者、许可和物件信息。AI 只用于明确标注的情景复原，不得冒充档案。没有合适的图，就不配图；不拿无关图片填充。 </p> <h2>七、更正</h2> <p> 事实错误会尽快确认、尽快更正，并在页面标注。解释性修订进入版本记录，不删旧版。读者可以写信到 <a href="mailto:hello@cngov.org">hello@cngov.org</a>。 </p> <h2>八、怎么引用我们</h2> <p> 引用时请保留文章标题、作者/编辑署名、发布日期、更新日期和 URL。若文章标注了“待复核”或“有争议”，请同时阅读来源与进一步阅读。不要把本站当作唯一来源；历史判断应回到一手材料与学术研究。 </p> <p style="margin-top:2.5rem; color:var(--muted);"> 最后更新：2026-12-03 </p> </div> </div>  </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">尘与土</span> <p> 权力会散场，故事不会。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h2>九个频道</h2> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h2>本站</h2> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="https://cngov.org/regions/">按区域</a> <a href="/search/">搜索</a> <a href="/topics/">母题索引</a> <a href="/start/">从这里开始</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="/standards/">编辑标准</a> <a href="/privacy/">隐私</a> <a href="/rss.xml">RSS 订阅</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 尘与土 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script>  </body> </html>
